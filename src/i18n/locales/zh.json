@@ -1,0 +1,54 @@
+{
+  "brand": {"kicker": "全球AI学习平台", "title": "ShareStudy", "tagline": "独学。共学。学世界。"},
+  "sections": {"auth": "登录与角色", "modes": "游戏模式", "dashboard": "学生面板", "matrix": "课程导入"},
+  "actions": {"language": "语言"},
+  "auth": {
+    "description": "选择安全的登录方式并立即开始学习。",
+    "google": "使用 Google 继续",
+    "email": "邮箱 + 密码",
+    "school": "学校代码",
+    "roles": {
+      "student": "学生账户，含XP与分析",
+      "teacher": "教师账户，含报告",
+      "solo": "独立学习者 + AI导师",
+      "admin": "管理员"
+    }
+  },
+  "modes": {
+    "duration": "时长：{{value}}",
+    "practice": {"title": "练习", "description": "有无计时均可，AI逐步讲解。", "duration": "灵活"},
+    "exam": {"title": "考试模式", "description": "90分钟高压模拟。", "duration": "90分钟"},
+    "survival": {"title": "生存", "description": "一次错误重置连击，XP加成。", "duration": "15分钟"},
+    "speed": {"title": "极速", "description": "与时间赛跑的快问快答。", "duration": "5分钟"},
+    "aiBattle": {"title": "AI对战", "description": "自适应AI对手。", "duration": "10分钟"},
+    "multiplayer": {"title": "多人", "description": "邀请同学并同步榜单。", "duration": "自定义"},
+    "daily": {"title": "每日挑战", "description": "每日更新跨学科任务。", "duration": "每日"},
+    "marathon": {"title": "马拉松", "description": "长时间练习以提升耐力。", "duration": "60分钟"}
+  },
+  "dashboard": {
+    "accuracy": "准确率",
+    "trending": "自适应练习带来上升趋势",
+    "examReadiness": "考试准备度",
+    "examBlurb": "基于数据的薄弱点修复",
+    "xp": "经验与段位",
+    "rankProgress": "查看加成与连击进度",
+    "subjects": "科目"
+  },
+  "subjects": {
+    "math": "数学",
+    "physics": "物理",
+    "chemistry": "化学",
+    "biology": "生物",
+    "history": "历史",
+    "english": "英语",
+    "computerScience": "计算机科学"
+  },
+  "matrix": {
+    "description": "上传课程矩阵或大纲，AI提取科目、主题和权重。",
+    "upload": "上传 PDF / 图片 / 文档",
+    "extract": "提取并映射",
+    "extractSubjects": "自动检测科目与主题",
+    "autoPlans": "生成学习计划和模拟题",
+    "weakness": "基于分析的弱点修复路径"
+  }
+}

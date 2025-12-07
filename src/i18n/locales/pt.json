@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "kicker": "Plataforma global de aprendizagem",
+    "title": "ShareStudy",
+    "tagline": "Estude sozinho. Estude junto. Estude o mundo."
+  },
+  "sections": {
+    "auth": "Acesso e perfis",
+    "modes": "Modos de jogo",
+    "dashboard": "Visão do estudante",
+    "matrix": "Ingestão de currículo"
+  },
+  "actions": {
+    "language": "Idioma"
+  },
+  "auth": {
+    "description": "Escolha um método seguro e comece a aprender agora.",
+    "google": "Continuar com Google",
+    "email": "E-mail + senha",
+    "school": "Código da escola",
+    "roles": {
+      "student": "Estudante com XP e análises",
+      "teacher": "Professor com relatórios",
+      "solo": "Autônomo com tutor de IA",
+      "admin": "Administrador"
+    }
+  },
+  "modes": {
+    "duration": "Duração: {{value}}",
+    "practice": {"title": "Prática", "description": "Treinos com ou sem tempo e explicações de IA.", "duration": "Flexível"},
+    "exam": {"title": "Modo prova", "description": "Simulações de 90 minutos com pressão realista.", "duration": "90 minutos"},
+    "survival": {"title": "Sobrevivência", "description": "Um erro reinicia a sequência; multiplicador de XP ativo.", "duration": "15 minutos"},
+    "speed": {"title": "Velocidade", "description": "Responda rapidamente contra o relógio.", "duration": "5 minutos"},
+    "aiBattle": {"title": "Batalha IA", "description": "Rival de IA que se adapta ao seu nível.", "duration": "10 minutos"},
+    "multiplayer": {"title": "Multijogador", "description": "Convide colegas e sincronize com rankings.", "duration": "Personalizado"},
+    "daily": {"title": "Desafio diário", "description": "Missões novas todos os dias.", "duration": "Diário"},
+    "marathon": {"title": "Maratona", "description": "Prática longa para resistência de prova.", "duration": "60 minutos"}
+  },
+  "dashboard": {
+    "accuracy": "Precisão",
+    "trending": "Tendência positiva com prática adaptativa",
+    "examReadiness": "Pronto para prova",
+    "examBlurb": "Recuperação direcionada dos pontos fracos",
+    "xp": "XP e ranking",
+    "rankProgress": "Acompanhe XP com multiplicadores e sequências",
+    "subjects": "Disciplinas"
+  },
+  "subjects": {
+    "math": "Matemática",
+    "physics": "Física",
+    "chemistry": "Química",
+    "biology": "Biologia",
+    "history": "História",
+    "english": "Inglês",
+    "computerScience": "Computação"
+  },
+  "matrix": {
+    "description": "Envie matrizes ou ementas; a IA extrai disciplinas e pesos.",
+    "upload": "Enviar PDF / imagem / doc",
+    "extract": "Extrair e mapear",
+    "extractSubjects": "Detecção automática de disciplinas e tópicos",
+    "autoPlans": "Gerar planos de estudo e simulados",
+    "weakness": "Caminhos de recuperação com base nos dados"
+  }
+}

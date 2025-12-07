@@ -1,0 +1,54 @@
+{
+  "brand": {"kicker": "Jukwaa la kujifunza la kimataifa", "title": "ShareStudy", "tagline": "Jifunze peke yako. Jifunze pamoja. Jifunze dunia."},
+  "sections": {"auth": "Ufikiaji na majukumu", "modes": "Mipangilio ya mchezo", "dashboard": "Dashibodi ya mwanafunzi", "matrix": "Upakiaji wa mtaala"},
+  "actions": {"language": "Lugha"},
+  "auth": {
+    "description": "Chagua njia salama ya kuingia na uanze haraka.",
+    "google": "Endelea na Google",
+    "email": "Barua pepe + nenosiri",
+    "school": "Nambari ya shule",
+    "roles": {
+      "student": "Mwanafunzi mwenye XP na uchanganuzi",
+      "teacher": "Mwalimu na ripoti",
+      "solo": "Mwanafunzi huru na mshauri wa AI",
+      "admin": "Msimamizi"
+    }
+  },
+  "modes": {
+    "duration": "Muda: {{value}}",
+    "practice": {"title": "Mafunzo", "description": "Majaribio yenye au bila muda na maelezo ya AI.", "duration": "Inayobadilika"},
+    "exam": {"title": "Hali ya Mtihani", "description": "Tathmini ya dakika 90 yenye shinikizo.", "duration": "Dakika 90"},
+    "survival": {"title": "Ocupaka", "description": "Kosa moja linaanzisha upya mfululizo; kiongezi cha XP.", "duration": "Dakika 15"},
+    "speed": {"title": "Kasi", "description": "Jibu haraka dhidi ya saa.", "duration": "Dakika 5"},
+    "aiBattle": {"title": "Mapambano ya AI", "description": "Mpinzani wa AI anayebadilika.", "duration": "Dakika 10"},
+    "multiplayer": {"title": "Wachezaji wengi", "description": "Alika wenzako na ulandanishe viwango.", "duration": "Imebinafsishwa"},
+    "daily": {"title": "Changamoto ya kila siku", "description": "Misheni mpya kila siku.", "duration": "Kila siku"},
+    "marathon": {"title": "Marathoni", "description": "Mafunzo marefu kwa ustahimilivu.", "duration": "Dakika 60"}
+  },
+  "dashboard": {
+    "accuracy": "Usahihi",
+    "trending": "Mwelekeo chanya na mazoezi yanayobadilika",
+    "examReadiness": "Uko tayari kwa mtihani",
+    "examBlurb": "Marekebisho ya udhaifu kulingana na data",
+    "xp": "XP na cheo",
+    "rankProgress": "Fuata vizidishi na misururu",
+    "subjects": "Masomo"
+  },
+  "subjects": {
+    "math": "Hisabati",
+    "physics": "Fizikia",
+    "chemistry": "Kemia",
+    "biology": "Baiolojia",
+    "history": "Historia",
+    "english": "Kiingereza",
+    "computerScience": "Sayansi ya Kompyuta"
+  },
+  "matrix": {
+    "description": "Pakia matrix au silabasi; AI hutambua masomo na uzani.",
+    "upload": "Pakia PDF / picha / hati",
+    "extract": "Toa na kupanga ramani",
+    "extractSubjects": "Utambuzi otomatiki wa masomo na mada",
+    "autoPlans": "Unda mipango ya kusoma na vivyombo vya mtihani",
+    "weakness": "Njia za kurekebisha udhaifu kulingana na takwimu"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "brand": {
+    "kicker": "Global AI learning OS",
+    "title": "ShareStudy",
+    "tagline": "Study alone. Study together. Study the world."
+  },
+  "sections": {
+    "auth": "Access & roles",
+    "modes": "Game modes",
+    "dashboard": "Student insight",
+    "matrix": "Curriculum ingestion"
+  },
+  "actions": {
+    "language": "Language"
+  },
+  "auth": {
+    "description": "Pick a secure login path and start learning instantly.",
+    "google": "Continue with Google",
+    "email": "Email + password",
+    "school": "School access code",
+    "roles": {
+      "student": "Student access with XP and analytics",
+      "teacher": "Teacher workspace with reports",
+      "solo": "Solo student with AI tutor",
+      "admin": "Admin oversight"
+    }
+  },
+  "modes": {
+    "duration": "Duration: {{value}}",
+    "practice": {
+      "title": "Practice",
+      "description": "Timed or untimed drills with AI explanations.",
+      "duration": "Flexible"
+    },
+    "exam": {
+      "title": "Exam mode",
+      "description": "High-stakes 90 minute simulations with proctoring cues.",
+      "duration": "90 minutes"
+    },
+    "survival": {
+      "title": "Survival",
+      "description": "One mistake resets the streak; XP multiplier active.",
+      "duration": "15 minutes"
+    },
+    "speed": {
+      "title": "Speed",
+      "description": "Beat the clock with rapid-fire prompts.",
+      "duration": "5 minutes"
+    },
+    "aiBattle": {
+      "title": "AI Battle",
+      "description": "Shadow AI rival adapts to your level.",
+      "duration": "10 minutes"
+    },
+    "multiplayer": {
+      "title": "Multiplayer",
+      "description": "Invite classmates and sync to leaderboards.",
+      "duration": "Custom"
+    },
+    "daily": {
+      "title": "Daily challenge",
+      "description": "Fresh set of cross-subject quests every day.",
+      "duration": "Daily"
+    },
+    "marathon": {
+      "title": "Marathon",
+      "description": "Long-form practice for exam endurance.",
+      "duration": "60 minutes"
+    }
+  },
+  "dashboard": {
+    "accuracy": "Accuracy",
+    "trending": "Trending upward with adaptive practice",
+    "examReadiness": "Exam readiness",
+    "examBlurb": "Targeted remediation for weak topics",
+    "xp": "XP & rank",
+    "rankProgress": "Track XP with multipliers and streaks",
+    "subjects": "Subjects tracked"
+  },
+  "subjects": {
+    "math": "Mathematics",
+    "physics": "Physics",
+    "chemistry": "Chemistry",
+    "biology": "Biology",
+    "history": "History",
+    "english": "English",
+    "computerScience": "Computer Science"
+  },
+  "matrix": {
+    "description": "Upload curriculum matrices or syllabi; AI extracts subjects, topics, and weightings.",
+    "upload": "Upload PDF / image / doc",
+    "extract": "Extract & map",
+    "extractSubjects": "Automatic subject, topic, and subtopic detection",
+    "autoPlans": "Generate study plans and exam simulators",
+    "weakness": "Weakness recovery paths based on analytics"
+  }
+}
