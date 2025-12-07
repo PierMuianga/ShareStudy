@@ -1,0 +1,54 @@
+{
+  "brand": {"kicker": "OS d'apprentissage mondial", "title": "ShareStudy", "tagline": "Étudier seul. Étudier ensemble. Étudier le monde."},
+  "sections": {"auth": "Accès et rôles", "modes": "Modes de jeu", "dashboard": "Vue étudiant", "matrix": "Ingestion du programme"},
+  "actions": {"language": "Langue"},
+  "auth": {
+    "description": "Choisissez une connexion sécurisée et commencez immédiatement.",
+    "google": "Continuer avec Google",
+    "email": "E-mail + mot de passe",
+    "school": "Code d'école",
+    "roles": {
+      "student": "Étudiant avec XP et analyses",
+      "teacher": "Enseignant avec rapports",
+      "solo": "Autonome avec tuteur IA",
+      "admin": "Administrateur"
+    }
+  },
+  "modes": {
+    "duration": "Durée : {{value}}",
+    "practice": {"title": "Entraînement", "description": "Exercices chronométrés ou libres avec explications IA.", "duration": "Flexible"},
+    "exam": {"title": "Mode examen", "description": "Simulation de 90 minutes sous pression.", "duration": "90 minutes"},
+    "survival": {"title": "Survie", "description": "Une erreur remet la série à zéro; multiplicateur d'XP.", "duration": "15 minutes"},
+    "speed": {"title": "Vitesse", "description": "Répondez vite contre la montre.", "duration": "5 minutes"},
+    "aiBattle": {"title": "Duel IA", "description": "Rival IA qui s'adapte à votre niveau.", "duration": "10 minutes"},
+    "multiplayer": {"title": "Multijoueur", "description": "Invitez des camarades et synchronisez les classements.", "duration": "Personnalisé"},
+    "daily": {"title": "Défi quotidien", "description": "Nouvelles missions chaque jour.", "duration": "Quotidien"},
+    "marathon": {"title": "Marathon", "description": "Pratique longue pour l'endurance.", "duration": "60 minutes"}
+  },
+  "dashboard": {
+    "accuracy": "Précision",
+    "trending": "Tendance positive avec pratique adaptative",
+    "examReadiness": "Préparation examen",
+    "examBlurb": "Remédiation ciblée des faiblesses",
+    "xp": "XP et rang",
+    "rankProgress": "Suivi des multiplicateurs et séries",
+    "subjects": "Disciplines suivies"
+  },
+  "subjects": {
+    "math": "Mathématiques",
+    "physics": "Physique",
+    "chemistry": "Chimie",
+    "biology": "Biologie",
+    "history": "Histoire",
+    "english": "Anglais",
+    "computerScience": "Informatique"
+  },
+  "matrix": {
+    "description": "Déposez matrices ou programmes; l'IA extrait les matières et pondérations.",
+    "upload": "Téléverser PDF / image / doc",
+    "extract": "Extraire et mapper",
+    "extractSubjects": "Détection automatique des matières et sujets",
+    "autoPlans": "Générer plans et simulateurs",
+    "weakness": "Parcours de remédiation basés sur les données"
+  }
+}

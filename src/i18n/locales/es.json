@@ -1,0 +1,54 @@
+{
+  "brand": {"kicker": "Plataforma global de IA", "title": "ShareStudy", "tagline": "Estudia solo. Estudia en grupo. Estudia el mundo."},
+  "sections": {"auth": "Acceso y roles", "modes": "Modos de juego", "dashboard": "Panel del estudiante", "matrix": "Ingesta curricular"},
+  "actions": {"language": "Idioma"},
+  "auth": {
+    "description": "Elige un método seguro y comienza a aprender.",
+    "google": "Continuar con Google",
+    "email": "Correo + contraseña",
+    "school": "Código escolar",
+    "roles": {
+      "student": "Estudiante con XP y analíticas",
+      "teacher": "Docente con reportes",
+      "solo": "Autónomo con tutor IA",
+      "admin": "Administrador"
+    }
+  },
+  "modes": {
+    "duration": "Duración: {{value}}",
+    "practice": {"title": "Práctica", "description": "Entrenamientos con IA explicando cada paso.", "duration": "Flexible"},
+    "exam": {"title": "Modo examen", "description": "Simulaciones de 90 minutos con presión real.", "duration": "90 minutos"},
+    "survival": {"title": "Supervivencia", "description": "Un fallo reinicia la racha; multiplicador de XP.", "duration": "15 minutos"},
+    "speed": {"title": "Velocidad", "description": "Responde rápido contra el reloj.", "duration": "5 minutos"},
+    "aiBattle": {"title": "Batalla IA", "description": "Rival IA adaptativo.", "duration": "10 minutos"},
+    "multiplayer": {"title": "Multijugador", "description": "Invita compañeros y sincroniza rankings.", "duration": "Personalizado"},
+    "daily": {"title": "Reto diario", "description": "Nuevas misiones cada día.", "duration": "Diario"},
+    "marathon": {"title": "Maratón", "description": "Práctica larga para resistencia.", "duration": "60 minutos"}
+  },
+  "dashboard": {
+    "accuracy": "Precisión",
+    "trending": "Tendencia positiva con práctica adaptativa",
+    "examReadiness": "Preparación de examen",
+    "examBlurb": "Recuperación de debilidades dirigida",
+    "xp": "XP y rango",
+    "rankProgress": "Seguimiento de multiplicadores y rachas",
+    "subjects": "Asignaturas"
+  },
+  "subjects": {
+    "math": "Matemáticas",
+    "physics": "Física",
+    "chemistry": "Química",
+    "biology": "Biología",
+    "history": "Historia",
+    "english": "Inglés",
+    "computerScience": "Informática"
+  },
+  "matrix": {
+    "description": "Carga matrices o sílabos; la IA extrae asignaturas y ponderaciones.",
+    "upload": "Subir PDF / imagen / doc",
+    "extract": "Extraer y mapear",
+    "extractSubjects": "Detección automática de asignaturas y temas",
+    "autoPlans": "Generar planes y simuladores",
+    "weakness": "Recorridos de recuperación basados en datos"
+  }
+}
